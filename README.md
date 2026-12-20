@@ -1,5 +1,7 @@
 # 雨课堂刷课助手 · 本地化修复版
 
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+
 基于 [Niuwh/yuketang-jiaoben](https://github.com/Niuwh/yuketang-jiaoben)（作者：风之子）v3.1.3 的修改版。
 原脚本头声明 `@license GPL3`，本修改版同样以 GPL-3.0 发布。
 
@@ -50,6 +52,16 @@ node --check yuketang.local.js
 - 习题处理完自动顺着 ai-workspace 左侧课程列表继续下一个任务点
 - 页面右上角显示「已完成」的任务点直接跳过，不再重看
 - 各补丁的具体说明见 `build_localize.py` 内注释
+
+## 许可证
+
+本项目以 [GNU General Public License v3.0](LICENSE) 开源。
+
+- `yuketang-src/yuketang.js`：基于 [Niuwh/yuketang-jiaoben](https://github.com/Niuwh/yuketang-jiaoben)（作者：风之子），版权归原作者所有
+- `lib/html2canvas.min.js`：MIT License
+- 其余修改：同样以 GPL-3.0 发布
+
+欢迎 Issue / PR。
 
 ## 免责声明
 
